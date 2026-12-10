@@ -1,6 +1,6 @@
 # Jhanvi Arora
 
-**AI / ML Engineer in Toronto.** I build production ML and AI: real-time ranking and anomaly-detection models, multi-agent systems, document AI and the platforms under them. Most recently Lead Data Science Engineer, leading a team of four.
+**AI / ML Engineer** .
 
 **[jhanviarora.site](https://www.jhanviarora.site)** · [LinkedIn](https://www.linkedin.com/in/jhanvia09/) · [X](https://x.com/jhanviaroraa_)
 
